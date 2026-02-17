@@ -14,7 +14,8 @@ namespace PharmacySystem
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Login_view());
+             Application.Run(new Login_view());
+            //Application.Run(new BuyMedicine());
         }
     }
 }

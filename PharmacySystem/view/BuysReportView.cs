@@ -146,7 +146,7 @@ namespace PharmacySystem.view
                     medicine_id = s.medicine_id,
                     count = s.count,
                     unit_price = s.unit_price,
-                    medicine = medicineDict.ContainsKey(s.medicine_id) ? medicineDict[s.medicine_id] : null
+                    //medicine = medicineDict.ContainsKey(s.medicine_id) ? medicineDict[s.medicine_id] : null
                 }).ToList();
             }
             catch (Exception ex)

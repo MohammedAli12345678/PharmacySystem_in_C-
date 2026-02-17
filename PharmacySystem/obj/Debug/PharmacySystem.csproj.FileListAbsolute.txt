@@ -12,3 +12,13 @@ D:\Applcations\Aplcation C# Asam\PharmacySystem\PharmacySystem\obj\Debug\Pharmac
 D:\Applcations\Aplcation C# Asam\PharmacySystem\PharmacySystem\obj\Debug\PharmacySystem.view.Users_View.resources
 D:\Applcations\Aplcation C# Asam\PharmacySystem\PharmacySystem\obj\Debug\PharmacySystem.csproj.GenerateResource.cache
 D:\Applcations\Aplcation C# Asam\PharmacySystem\PharmacySystem\obj\Debug\PharmacySystem.csproj.CoreCompileInputs.cache
+D:\Applcations\Aplcation C# Asam\PharmacySystem\PharmacySystem\bin\Debug\PharmacySystem.exe.config
+D:\Applcations\Aplcation C# Asam\PharmacySystem\PharmacySystem\bin\Debug\PharmacySystem.exe
+D:\Applcations\Aplcation C# Asam\PharmacySystem\PharmacySystem\bin\Debug\PharmacySystem.pdb
+D:\Applcations\Aplcation C# Asam\PharmacySystem\PharmacySystem\bin\Debug\EntityFramework.dll
+D:\Applcations\Aplcation C# Asam\PharmacySystem\PharmacySystem\bin\Debug\EntityFramework.SqlServer.dll
+D:\Applcations\Aplcation C# Asam\PharmacySystem\PharmacySystem\bin\Debug\EntityFramework.xml
+D:\Applcations\Aplcation C# Asam\PharmacySystem\PharmacySystem\bin\Debug\EntityFramework.SqlServer.xml
+D:\Applcations\Aplcation C# Asam\PharmacySystem\PharmacySystem\obj\Debug\PharmacySystem.csproj.CopyComplete
+D:\Applcations\Aplcation C# Asam\PharmacySystem\PharmacySystem\obj\Debug\PharmacySystem.exe
+D:\Applcations\Aplcation C# Asam\PharmacySystem\PharmacySystem\obj\Debug\PharmacySystem.pdb
